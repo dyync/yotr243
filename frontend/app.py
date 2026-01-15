@@ -2317,7 +2317,7 @@ def llm_prompt(*params):
                 "vllmcontainer":"container_vllm_xoo",
                 "image":"xoo4foo/zzvllm52:latest",
                 "port":1370,
-                "model":"Qwen/Qwen2.5-1.5B-Instruct",
+                "model":"mistralai/Mistral-7B-v0.1",
                 "tensor_parallel_size":1,
                 "gpu_memory_utilization":0.87,
                 "max_model_len":4096
@@ -2330,7 +2330,7 @@ def llm_prompt(*params):
         req_params = PromptComponents(*params)
 
         DEFAULTS_PROMPT = {
-            "model": "Qwen/Qwen2.5-1.5B-Instruct",
+            "model": "mistralai/Mistral-7B-v0.1",
             "vllmcontainer": "container_vllm_xoo",
             "port": 1370,
             "prompt": "Tell a joke",
@@ -2369,7 +2369,7 @@ def llm_prompt(*params):
                     "vllmcontainer":"container_vllm_xoo",
                     "image":"xoo4foo/zzvllm52:latest",
                     "port":1370,
-                    "model":"Qwen/Qwen2.5-1.5B-Instruct",
+                    "model":"mistralai/Mistral-7B-v0.1",
                     "tensor_parallel_size":1,
                     "gpu_memory_utilization":0.7,
                     "max_model_len":4096
@@ -3707,7 +3707,7 @@ if __name__ == "__main__":
             "vllmcontainer":"container_vllm_xoo",
             "image":"xoo4foo/zzvllm52:latest",
             "port":1370,
-            "model":"Qwen/Qwen2.5-1.5B-Instruct",
+            "model":"mistralai/Mistral-7B-v0.1",
             "tensor_parallel_size":1,
             "gpu_memory_utilization":0.7,
             "max_model_len":4096
@@ -3818,7 +3818,7 @@ if __name__ == "__main__":
                                 "vllmcontainer":"container_vllm_xoo",
                                 "image":"xoo4foo/zzvllm52:latest",
                                 "port":1370,
-                                "model":"Qwen/Qwen2.5-1.5B-Instruct",
+                                "model":"mistralai/Mistral-7B-v0.1",
                                 "tensor_parallel_size":1,
                                 "gpu_memory_utilization":0.87,
                                 "max_model_len":4096
@@ -3832,7 +3832,7 @@ if __name__ == "__main__":
 
                         response = requests.post(BACKEND_URL, json={
                             "method": "generate",
-                            "model": "Qwen/Qwen2.5-1.5B-Instruct",
+                            "model": "mistralai/Mistral-7B-v0.1",
                             "vllmcontainer": "container_vllm_xoo",
                             "port": 1370,
                             "prompt": req_data["prompt"],
@@ -3860,7 +3860,7 @@ if __name__ == "__main__":
                                     "vllmcontainer": "container_vllm_xoo",
                                     "image": "xoo4foo/zzvllm52:latest",
                                     "port": 1370,
-                                    "model": "Qwen/Qwen2.5-1.5B-Instruct",
+                                    "model": "mistralai/Mistral-7B-v0.1",
                                     "tensor_parallel_size": 1,
                                     "gpu_memory_utilization": 0.7,
                                     "max_model_len": 4096
@@ -3872,7 +3872,7 @@ if __name__ == "__main__":
                                 if wait_for_vllm():
                                     response = requests.post(BACKEND_URL, json={
                                         "method": "generate",
-                                        "model": "Qwen/Qwen2.5-1.5B-Instruct",
+                                        "model": "mistralai/Mistral-7B-v0.1",
                                         "vllmcontainer": "container_vllm_xoo",
                                         "port": 1370,
                                         "prompt": req_data["prompt"],

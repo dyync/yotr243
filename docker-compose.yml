@@ -126,7 +126,7 @@ services:
               capabilities: [gpu]
     command: [
       "python", "app.py",
-      "--model", "Qwen/Qwen2.5-1.5B-Instruct",
+      "--model", "mistralai/Mistral-7B-v0.1",
       "--port", "1370",
       "--tensor-parallel-size", "1",
       "--gpu-memory-utilization", "0.7",  # Reduced from 0.85
